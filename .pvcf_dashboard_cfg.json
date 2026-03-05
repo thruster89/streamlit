@@ -1,0 +1,9 @@
+{
+  "db_path": "C:\\python\\cf_module\\PROJ_O2.vdb",
+  "table": "OD_CF",
+  "db_type_idx": 2,
+  "time_col": "SETL_AFT_PASS_MMCNT",
+  "color_col": null,
+  "agg_func": "sum",
+  "filters": {}
+}
